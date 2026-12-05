@@ -1,9 +1,5 @@
 # raphael-nt.github.io
 
-Home page of irap.club with links to the iRAP tools :
+Home page of irap.club : the iRAP name and the contact links (Facebook, Instagram and TikTok).
 
-- VEX GO Builder, Viewer and VEX Unofficial Timer : now on https://emojibots.net
-- Arduino Day : Alvik Match Control
-- Alvik Simulation
-
-Social links at the bottom right : Facebook, Instagram and TikTok of iRAP.
+The VEX tools (Builder, Viewer, Timer) moved to https://emojibots.net.

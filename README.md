@@ -2,8 +2,7 @@
 
 Home page of irap.club with links to the iRAP tools :
 
-- VEX GO Builder
-- VEX Unofficial Timer
+- VEX GO Builder, Viewer and VEX Unofficial Timer : now on https://emojibots.net
 - Arduino Day : Alvik Match Control
 - Alvik Simulation
 
